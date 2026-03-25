@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="بريق النظافة - شركة تنظيف احترافية متخصصة في تنظيف المنازل، التعقيم، تنظيف الواجهات والسجاد. خبرة 7+ سنوات، +500 مشروع ناجح، رضا 98%">
+    <meta name="keywords" content="تنظيف منازل, تعقيم, تنظيف سجاد, تنظيف واجهات, شركة نظافة, تنظيف احترافي">
+    <meta name="author" content="بريق النظافة">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="بريق النظافة | خدمات تنظيف احترافية">
+    <meta property="og:description" content="شركة تنظيف احترافية متخصصة - خبرة 7+ سنوات - رضا 98%">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com">
+    <meta property="og:image" content="images/og-image.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="بريق النظافة | خدمات تنظيف احترافية">
+    <meta name="twitter:description" content="شركة تنظيف احترافية متخصصة - خبرة 7+ سنوات">
+
+    <title>بريق النظافة | خدمات تنظيف احترافية متكاملة</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "بريق النظافة",
+        "description": "شركة تنظيف احترافية متخصصة في تنظيف المنازل والتعقيم",
+        "url": "https://yourdomain.com",
+        "telephone": "+966500000000",
+        "email": "info@buraq-cleaning.com",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "SA",
+            "addressLocality": "الرياض"
+        },
+        "openingHours": "Mo-Sa 08:00-20:00",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "reviewCount": "500"
+        }
+    }
+    </script>
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">بريق النظافة</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">الرئيسية</a></li>
+                <li><a href="pages/services.html">خدماتنا</a></li>
+                <li><a href="pages/about.html">عن الشركة</a></li>
+                <li><a href="pages/team.html">فريقنا</a></li>
+                <li><a href="pages/blog.html">المدونة</a></li>
+                <li><a href="pages/careers.html">الوظائف</a></li>
+                <li><a href="pages/contact.html">تواصل معنا</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Dark Mode Toggle -->
+                <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الليلي">
+                    <i class="fas fa-sun"></i>
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <!-- CTA Button -->
+                <a href="https://wa.me/966500000000" class="btn btn-primary nav-cta" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>احصل على عرض</span>
+                </a>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="menu-toggle" id="menuToggle" aria-label="قائمة الجوال">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <ul class="mobile-nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="pages/services.html">خدماتنا</a></li>
+                <li><a href="pages/about.html">عن الشركة</a></li>
+                <li><a href="pages/team.html">فريقنا</a></li>
+                <li><a href="pages/blog.html">المدونة</a></li>
+                <li><a href="pages/careers.html">الوظائف</a></li>
+                <li><a href="pages/contact.html">تواصل معنا</a></li>
+            </ul>
+            <a href="https://wa.me/966500000000" class="btn btn-primary mobile-cta" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+                <span>احصل على عرض مجاني</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section with 3D Background -->
+    <section class="hero" id="hero">
+        <div class="hero-3d-bg" id="hero3dBg"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-down">
+                <i class="fas fa-award"></i>
+                <span>7+ سنوات من الخبرة</span>
+            </div>
+
+            <h1 class="hero-title" data-aos="fade-up">
+                <span class="title-line">نحول مساحتك</span>
+                <span class="title-line highlight">إلى تحفة نظيفة</span>
+            </h1>
+
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="100">
+                خدمات تنظيف احترافية تعيد لمنزلك بريقه. فريق مدرب، مواد آمنة 100%، وضمان جودة على كل خدمة.
+            </p>
+
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="200">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="5000">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">عميل راضٍ</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="98">0</span>
+                    <span class="stat-suffix">%</span>
+                    <span class="stat-label">رضا العملاء</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="7">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">سنوات خبرة</span>
+                </div>
+            </div>
+
+            <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+                <a href="pages/services.html" class="btn btn-primary btn-lg">
+                    <span>اكتشف خدماتنا</span>
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+                <a href="https://wa.me/966500000000" class="btn btn-outline btn-lg" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>استشارة مجانية</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-scroll">
+            <div class="scroll-indicator">
+                <span>اسحب للأسفل</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">خدماتنا المتميزة</span>
+                <h2 class="section-title">حلول تنظيف شاملة لكل احتياج</h2>
+                <p class="section-description">نقدم مجموعة متكاملة من خدمات التنظيف الاحترافية بأعلى معايير الجودة</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="service-title">تنظيف المنازل</h3>
+                    <p class="service-description">تنظيف عميق لكل ركن في منزلك مع مواد آمنة وفعالة</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> تنظيف شامل لجميع الغرف</li>
+                        <li><i class="fas fa-check"></i> تعقيم وتطهير</li>
+                        <li><i class="fas fa-check"></i> إزالة الروائح</li>
+                    </ul>
+                    <a href="pages/services.html#home" class="service-link">
+                        <span>المزيد من التفاصيل</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <h3 class="service-title">التعقيم الاحترافي</h3>
+                    <p class="service-description">تعقيم شامل يقضي على 99.9% من الجراثيم والفيروسات</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> معتمد من وزارة الصحة</li>
+                        <li><i class="fas fa-check"></i> مواد آمنة على الأطفال</li>
+                        <li><i class="fas fa-check"></i> فعالية 99.9%</li>
+                    </ul>
+                    <a href="pages/services.html#sanitization" class="service-link">
+                        <span>المزيد من التفاصيل</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 class="service-title">تنظيف الواجهات</h3>
+                    <p class="service-description">إعادة لمعان واجهتك الخارجية بأحدث التقنيات</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> تنظيف الزجاج والكلادينج</li>
+                        <li><i class="fas fa-check"></i> إزالة البقع العميقة</li>
+                        <li><i class="fas fa-check"></i> حماية من التلف</li>
+                    </ul>
+                    <a href="pages/services.html#facade" class="service-link">
+                        <span>المزيد من التفاصيل</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">
+                        <i class="fas fa-rug"></i>
+                    </div>
+                    <h3 class="service-title">تنظيف السجاد</h3>
+                    <p class="service-description">إحياء ألوان سجادك وإزالة أصعب البقع</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> تنظيف بالبخار</li>
+                        <li><i class="fas fa-check"></i> إزالة البقع الصعبة</li>
+                        <li><i class="fas fa-check"></i> تجفيف سريع</li>
+                    </ul>
+                    <a href="pages/services.html#carpet" class="service-link">
+                        <span>المزيد من التفاصيل</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="services-cta" data-aos="fade-up">
+                <a href="pages/services.html" class="btn btn-primary">
+                    <span>عرض جميع الخدمات</span>
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us" id="whyUs">
+        <div class="container">
+            <div class="why-us-grid">
+                <div class="why-us-content" data-aos="fade-right">
+                    <span class="section-subtitle">لماذا نحن؟</span>
+                    <h2 class="section-title">الاختيار الأمثل لتنظيف منزلك</h2>
+                    <p class="why-us-description">
+                        نجمع بين الخبرة العملية والتقنيات الحديثة لنقدم لك تجربة تنظيف لا مثيل لها. كل خدمة نقدمها
+                        مدعومة بضمان الجودة والالتزام التام بالمواعيد.
+                    </p>
+
+                    <div class="why-us-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>ضمان الجودة</h4>
+                                <p>نضمن رضاك التام أو نعيد الخدمة مجاناً</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-user-shield"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>عمالة أمينة</h4>
+                                <p>فريق مدرب ومؤهل بأعلى معايير الأمان</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>سرعة في التنفيذ</h4>
+                                <p>نلتزم بالمواعيد بدقة وننهي العمل في الوقت المحدد</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h4>مواد آمنة 100%</h4>
+                                <p>نستخدم منتجات صديقة للبيئة وآمنة على الأطفال</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="why-us-image" data-aos="fade-left">
+                    <div class="image-wrapper">
+                        <div class="image-main">
+                            <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&h=700&fit=crop"
+                                alt="فريق تنظيف احترافي" loading="lazy">
+                        </div>
+                        <div class="floating-card experience-card">
+                            <span class="card-number">7+</span>
+                            <span class="card-text">سنوات خبرة</span>
+                        </div>
+                        <div class="floating-card rating-card">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="card-text">4.8/5 تقييم</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before & After Section -->
+    <section class="before-after" id="beforeAfter">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">نتائج أعمالنا</span>
+                <h2 class="section-title">شاهد الفرق بنفسك</h2>
+                <p class="section-description">نتائج حقيقية من مشاريعنا المنجزة</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="home">منازل</button>
+                <button class="filter-btn" data-filter="carpet">سجاد</button>
+                <button class="filter-btn" data-filter="facade">واجهات</button>
+                <button class="filter-btn" data-filter="sanitization">تعقيم</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="ba-gallery" data-aos="fade-up">
+                <div class="ba-item" data-category="home">
+                    <div class="ba-card">
+                        <div class="ba-slider">
+                            <div class="ba-before">
+                                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop"
+                                    alt="قبل التنظيف" loading="lazy">
+                                <span class="ba-label">قبل</span>
+                            </div>
+                            <div class="ba-after">
+                                <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=400&fit=crop"
+                                    alt="بعد التنظيف" loading="lazy">
+                                <span class="ba-label">بعد</span>
+                            </div>
+                            <div class="ba-handle">
+                                <div class="ba-handle-icon">
+                                    <i class="fas fa-arrows-alt-h"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ba-info">
+                            <h4>تنظيف مطبخ عميق</h4>
+                            <div class="ba-badges">
+                                <span class="badge"><i class="fas fa-clock"></i> 3 ساعات</span>
+                                <span class="badge"><i class="fas fa-check-circle"></i> مواد آمنة</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ba-item" data-category="carpet">
+                    <div class="ba-card">
+                        <div class="ba-slider">
+                            <div class="ba-before">
+                                <img src="https://images.unsplash.com/photo-1558317374-067fb5f30001?w=600&h=400&fit=crop"
+                                    alt="قبل التنظيف" loading="lazy">
+                                <span class="ba-label">قبل</span>
+                            </div>
+                            <div class="ba-after">
+                                <img src="https://images.unsplash.com/photo-1558317374-067fb5f30001?w=600&h=400&fit=crop&sat=-100"
+                                    alt="بعد التنظيف" loading="lazy">
+                                <span class="ba-label">بعد</span>
+                            </div>
+                            <div class="ba-handle">
+                                <div class="ba-handle-icon">
+                                    <i class="fas fa-arrows-alt-h"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ba-info">
+                            <h4>تنظيف سجاد بالبخار</h4>
+                            <div class="ba-badges">
+                                <span class="badge"><i class="fas fa-clock"></i> 2 ساعة</span>
+                                <span class="badge"><i class="fas fa-check-circle"></i> تجفيف فوري</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ba-item" data-category="facade">
+                    <div class="ba-card">
+                        <div class="ba-slider">
+                            <div class="ba-before">
+                                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop"
+                                    alt="قبل التنظيف" loading="lazy">
+                                <span class="ba-label">قبل</span>
+                            </div>
+                            <div class="ba-after">
+                                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop&sat=-100"
+                                    alt="بعد التنظيف" loading="lazy">
+                                <span class="ba-label">بعد</span>
+                            </div>
+                            <div class="ba-handle">
+                                <div class="ba-handle-icon">
+                                    <i class="fas fa-arrows-alt-h"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ba-info">
+                            <h4>تنظيف واجهة زجاجية</h4>
+                            <div class="ba-badges">
+                                <span class="badge"><i class="fas fa-clock"></i> 4 ساعات</span>
+                                <span class="badge"><i class="fas fa-check-circle"></i> بدون بقع</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ba-item" data-category="sanitization">
+                    <div class="ba-card">
+                        <div class="ba-slider">
+                            <div class="ba-before">
+                                <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&h=400&fit=crop"
+                                    alt="قبل التعقيم" loading="lazy">
+                                <span class="ba-label">قبل</span>
+                            </div>
+                            <div class="ba-after">
+                                <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&h=400&fit=crop&sat=-100"
+                                    alt="بعد التعقيم" loading="lazy">
+                                <span class="ba-label">بعد</span>
+                            </div>
+                            <div class="ba-handle">
+                                <div class="ba-handle-icon">
+                                    <i class="fas fa-arrows-alt-h"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ba-info">
+                            <h4>تعقيم شامل للمنزل</h4>
+                            <div class="ba-badges">
+                                <span class="badge"><i class="fas fa-clock"></i> 5 ساعات</span>
+                                <span class="badge"><i class="fas fa-check-circle"></i> معتمد</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ba-cta" data-aos="fade-up">
+                <a href="https://wa.me/966500000000" class="btn btn-primary" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>احصل على نفس النتيجة الآن</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section" id="videoSection">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">شاهد جودة عملنا</span>
+                <h2 class="section-title">فيديوهات من أرض الواقع</h2>
+                <p class="section-description">لقطات حقيقية من مشاريعنا المنجزة</p>
+            </div>
+
+            <div class="video-grid" data-aos="fade-up">
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <video
+                            poster="https://images.unsplash.com/photo-1581578731548-c64695cd6952?w=800&h=450&fit=crop"
+                            controls preload="none">
+                            <source src="videos/cleaning-demo.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-overlay">
+                            <button class="play-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <h4>تنظيف منزل كامل</h4>
+                    <p>مشروع تنظيف شقة 3 غرف في الرياض</p>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <video poster="https://images.unsplash.com/photo-1558317374-067fb5f30001?w=800&h=450&fit=crop"
+                            controls preload="none">
+                            <source src="videos/carpet-cleaning.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-overlay">
+                            <button class="play-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <h4>تنظيف سجاد بالبخار</h4>
+                    <p>إزالة بقع عميقة من سجاد صالون</p>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <video
+                            poster="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&h=450&fit=crop"
+                            controls preload="none">
+                            <source src="videos/facade-cleaning.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-overlay">
+                            <button class="play-btn">
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <h4>تنظيف واجهة مبنى</h4>
+                    <p>تنظيف واجهة زجاجية لشركة تجارية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">آراء عملائنا</span>
+                <h2 class="section-title">ماذا يقول عنا عملاؤنا</h2>
+                <p class="section-description">ثقة عملائنا هي أكبر إنجاز لنا</p>
+            </div>
+
+            <div class="testimonials-grid" data-aos="fade-up">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "خدمة ممتازة وفريق محترف جداً. منزلي أصبح كالجديد بعد زيارتهم. أنصح الجميع بالتعامل معهم."
+                    </p>
+                    <div class="testimonial-author">
+                        <div style="width:60px;height:60px;min-width:60px;border-radius:50%;background:linear-gradient(135deg,#0d9488,#14b8a6);display:flex;align-items:center;justify-content:center;font-size:1.6rem;font-weight:700;color:#fff;font-family:'Tajawal',sans-serif;box-shadow:0 4px 15px rgba(20,184,166,0.35);">أ</div>
+                        <div class="author-info">
+                            <h4>أحمد محمد</h4>
+                            <span>الرياض</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "التزام تام بالمواعيد وجودة عالية في العمل. سجادتي عادت كالجديدة بعد التنظيف بالبخار."
+                    </p>
+                    <div class="testimonial-author">
+                        <div style="width:60px;height:60px;min-width:60px;border-radius:50%;background:linear-gradient(135deg,#0d9488,#14b8a6);display:flex;align-items:center;justify-content:center;font-size:1.6rem;font-weight:700;color:#fff;font-family:'Tajawal',sans-serif;box-shadow:0 4px 15px rgba(20,184,166,0.35);">س</div>
+                        <div class="author-info">
+                            <h4>ساره مجدي</h4>
+                            <span>جدة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "تعاملت معهم لتعقيم مكتبي وكانت النتيجة رائعة. مواد آمنة وريحة منعشة استمرت لأيام."
+                    </p>
+                    <div class="testimonial-author">
+                        <div style="width:60px;height:60px;min-width:60px;border-radius:50%;background:linear-gradient(135deg,#0d9488,#14b8a6);display:flex;align-items:center;justify-content:center;font-size:1.6rem;font-weight:700;color:#fff;font-family:'Tajawal',sans-serif;box-shadow:0 4px 15px rgba(20,184,166,0.35);">خ</div>
+                        <div class="author-info">
+                            <h4>خالد السالم</h4>
+                            <span>الدمام</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rating System -->
+            <div class="rating-system" data-aos="fade-up">
+                <div class="rating-summary">
+                    <div class="rating-score">
+                        <span class="score" id="averageRating">4.8</span>
+                        <span class="out-of">/5</span>
+                    </div>
+                    <div class="rating-stars" id="ratingStars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="rating-count">بناءً على <span id="totalRatings">500</span> تقييم</p>
+                </div>
+
+                <div class="rate-us">
+                    <p>قيّم تجربتك معنا</p>
+                    <div class="star-input" id="starInput">
+                        <i class="far fa-star" data-rating="1"></i>
+                        <i class="far fa-star" data-rating="2"></i>
+                        <i class="far fa-star" data-rating="3"></i>
+                        <i class="far fa-star" data-rating="4"></i>
+                        <i class="far fa-star" data-rating="5"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-subtitle">الأسئلة الشائعة</span>
+                <h2 class="section-title">كل ما تريد معرفته</h2>
+                <p class="section-description">إجابات واضحة على أكثر الأسئلة تكراراً</p>
+            </div>
+
+            <div class="faq-grid" data-aos="fade-up">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>كم تستغرق عملية التنظيف العادية؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>تختلف المدة حسب حجم المساحة ونوع الخدمة. عادةً ما تستغرق تنظيف شقة 3 غرف من 3 إلى 5 ساعات.
+                            نلتزم بالموعد المحدد وننهي العمل في الوقت المتفق عليه.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>هل المواد المستخدمة آمنة على الأطفال والحيوانات؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>نعم، نستخدم مواد تنظيف صديقة للبيئة وآمنة 100% على الأطفال والحيوانات الأليفة. جميع منتجاتنا
+                            معتمدة من وزارة الصحة وخالية من المواد الكيميائية الضارة.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>هل تقدمون ضمان على الخدمات؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>نعم، نقدم ضمان رضا كامل على جميع خدماتنا. إذا لم تكن راضياً عن النتيجة، سنقوم بإعادة الخدمة
+                            مجاناً حتى تحصل على النتيجة المطلوبة.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>كيف يمكنني حجز موعد؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>يمكنك الحجز بسهولة عبر الضغط على زر الواتساب أو الاتصال المباشر بنا. فريقنا متواجد للرد على
+                            استفساراتك وتحديد الموعد المناسب لك.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>هل تغطون جميع مناطق المملكة؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>نعم، نقدم خدماتنا في الرياض، جدة، الدمام، ومكة. كما نغطي المدن المجاورة لهذه المناطق. تواصل
+                            معنا للتأكد من توفر الخدمة في منطقتك.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>ما هي طرق الدفع المتاحة؟</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>نقبل الدفع نقداً، عبر التحويل البنكي، أو البطاقات الائتمانية. كما نقدم خيار الدفع الإلكتروني
+                            عبر Apple Pay وSTC Pay.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="cta">
+        <div class="cta-bg"></div>
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <h2>جاهز لتحويل منزلك؟</h2>
+                <p>احصل على استشارة مجانية وعرض سعر مخصص لاحتياجاتك</p>
+                <div class="cta-actions">
+                    <a href="https://wa.me/966500000000" class="btn btn-white btn-lg" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>تواصل عبر واتساب</span>
+                    </a>
+                    <a href="tel:+966500000000" class="btn btn-outline-white btn-lg">
+                        <i class="fas fa-phone"></i>
+                        <span>اتصل الآن</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon">✨</span>
+                        <span class="logo-text">بريق النظافة</span>
+                    </a>
+                    <p class="footer-description">
+                        شركة تنظيف احترافية متخصصة في تقديم حلول تنظيف شاملة بأعلى معايير الجودة والأمان.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="pages/services.html">خدماتنا</a></li>
+                        <li><a href="pages/about.html">عن الشركة</a></li>
+                        <li><a href="pages/team.html">فريقنا</a></li>
+                        <li><a href="pages/blog.html">المدونة</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>خدماتنا</h4>
+                    <ul>
+                        <li><a href="pages/services.html#home">تنظيف المنازل</a></li>
+                        <li><a href="pages/services.html#sanitization">التعقيم</a></li>
+                        <li><a href="pages/services.html#facade">تنظيف الواجهات</a></li>
+                        <li><a href="pages/services.html#carpet">تنظيف السجاد</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>تواصل معنا</h4>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>الرياض، المملكة العربية السعودية</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+966500000000">+966 50 000 0000</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@buraq-cleaning.com">info@buraq-cleaning.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 بريق النظافة. جميع الحقوق محفوظة.</p>
+                <div class="footer-legal">
+                    <a href="pages/privacy.html">سياسة الخصوصية</a>
+                    <a href="pages/terms.html">الشروط والأحكام</a>
+                    <a href="pages/cookies.html">سياسة ملفات تعريف الارتباط</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/966500000000?text=مرحباً، أرغب في الحصول على استشارة مجانية" class="whatsapp-float"
+        target="_blank" aria-label="تواصل عبر واتساب">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">استشارة مجانية</span>
+    </a>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span class="toast-message">تم بنجاح!</span>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

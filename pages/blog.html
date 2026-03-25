@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مدونة بريق النظافة - نصائح وإرشادات حول التنظيف والتعقيم والحفاظ على المنزل">
+    <title>المدونة | بريق النظافة</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pages.css">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text">بريق النظافة</span>
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html">الرئيسية</a></li>
+                <li><a href="services.html">خدماتنا</a></li>
+                <li><a href="about.html">عن الشركة</a></li>
+                <li><a href="team.html">فريقنا</a></li>
+                <li><a href="blog.html" class="active">المدونة</a></li>
+                <li><a href="careers.html">الوظائف</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الليلي">
+                    <i class="fas fa-sun"></i>
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <a href="https://wa.me/966500000000" class="btn btn-primary nav-cta" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>احصل على عرض</span>
+                </a>
+                
+                <button class="menu-toggle" id="menuToggle" aria-label="قائمة الجوال">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <ul class="mobile-nav-links">
+                <li><a href="../index.html">الرئيسية</a></li>
+                <li><a href="services.html">خدماتنا</a></li>
+                <li><a href="about.html">عن الشركة</a></li>
+                <li><a href="team.html">فريقنا</a></li>
+                <li><a href="blog.html">المدونة</a></li>
+                <li><a href="careers.html">الوظائف</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+            <a href="https://wa.me/966500000000" class="btn btn-primary mobile-cta" target="_blank">
+                <i class="fab fa-whatsapp"></i>
+                <span>احصل على عرض مجاني</span>
+            </a>
+        </div>
+    </div>
+    
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-bg"></div>
+        <div class="container">
+            <div class="page-header-content">
+                <span class="page-subtitle">نصائح وإرشادات</span>
+                <h1 class="page-title">مدونة بريق النظافة</h1>
+                <p class="page-description">محتوى احترافي يساعدك في الحفاظ على نظافة منزلك</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Blog Section -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&h=400&fit=crop" alt="تنظيف المطبخ">
+                        <span class="blog-category">نصائح تنظيف</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 10 مارس 2024</span>
+                            <span><i class="fas fa-clock"></i> 5 دقائق</span>
+                        </div>
+                        <h3>10 نصائح ذهبية لتنظيف المطبخ بسرعة وفعالية</h3>
+                        <p>تعرف على أسرار تنظيف المطبخ بشكل احترافي مع هذه النصائح العملية التي توفر لك الوقت والجهد...</p>
+                        <a href="#" class="read-more">
+                            <span>اقرأ المزيد</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&h=400&fit=crop" alt="تعقيم المنزل">
+                        <span class="blog-category">تعقيم</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 5 مارس 2024</span>
+                            <span><i class="fas fa-clock"></i> 4 دقائق</span>
+                        </div>
+                        <h3>دليلك الشامل لتعقيم المنزل بشكل صحيح</h3>
+                        <p>تعرف على الفرق بين التنظيف والتعقيم، وكيفية تعقيم منزلك بشكل فعال للحماية من الجراثيم والفيروسات...</p>
+                        <a href="#" class="read-more">
+                            <span>اقرأ المزيد</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1558317374-067fb5f30001?w=600&h=400&fit=crop" alt="تنظيف السجاد">
+                        <span class="blog-category">تنظيف السجاد</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 28 فبراير 2024</span>
+                            <span><i class="fas fa-clock"></i> 6 دقائق</span>
+                        </div>
+                        <h3>كيفية إزالة أصعب البقع من السجاد في المنزل</h3>
+                        <p>دليل عملي لإزالة البقع الصعبة مثل القهوة، الحبر، والزيوت من السجاد باستخدام مواد طبيعية متوفرة في كل منزل...</p>
+                        <a href="#" class="read-more">
+                            <span>اقرأ المزيد</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&h=400&fit=crop" alt="تنظيف الحمام">
+                        <span class="blog-category">نصائح تنظيف</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 20 فبراير 2024</span>
+                            <span><i class="fas fa-clock"></i> 4 دقائق</span>
+                        </div>
+                        <h3>أسرار تنظيف الحمام ولمعانه كالجديد</h3>
+                        <p>تعرف على أفضل الطرق لتنظيف الحمام والتخلص من الرواسب الكلسية والعفن مع الحفاظ على لمعان السيراميك...</p>
+                        <a href="#" class="read-more">
+                            <span>اقرأ المزيد</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=400&fit=crop" alt="تنظيف المنزل">
+                        <span class="blog-category">تنظيف المنزل</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 15 فبراير 2024</span>
+                            <span><i class="fas fa-clock"></i> 7 دقائق</span>
+                        </div>
+                        <h3>جدول تنظيف أسبوعي لمنزل نظيف دائماً</h3>
+                        <p>تعلم كيفية تنظيم وقتك لإبقاء منزلك نظيفاً دائماً مع هذا الجدول العملي المقسم يومياً وأسبوعياً...</p>
+                        <a href="#" class="read-more">
+                            <span>اقرأ المزيد</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop" alt="تنظيف الواجهات">
+                        <span class="blog-category">تنظيف الواجهات</span>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 10 فبراير 2024</span>
+                            <span><i class="fas fa-clock"></i> 5 دقائق</span>
+                        </div>
+                        <h3>متى وكيف تنظف واجهة منزلك الخارجية؟</h3>
+                        <p>دليل شامل حول أهمية تنظيف الواجهات الخارجية ومتى يجب الاستعانة بالمحترفين لإنجاز هذه المهمة...</p>
+                        <a href="#" class="read-more">
+                            <span>اقرأ المزيد</span>
+                            <i class="fas fa-arrow-left"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="pagination">
+                <a href="#" class="page-btn active">1</a>
+                <a href="#" class="page-btn">2</a>
+                <a href="#" class="page-btn">3</a>
+                <span class="page-dots">...</span>
+                <a href="#" class="page-btn"><i class="fas fa-chevron-left"></i></a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Newsletter Section -->
+    <section class="newsletter-section alt-bg">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h3>اشترك في نشرتنا البريدية</h3>
+                    <p>احصل على أحدث النصائح والإرشادات مباشرة إلى بريدك الإلكتروني</p>
+                </div>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="أدخل بريدك الإلكتروني" required>
+                    <button type="submit" class="btn btn-primary">
+                        <span>اشترك الآن</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="footer-logo">
+                        <span class="logo-icon">✨</span>
+                        <span class="logo-text">بريق النظافة</span>
+                    </a>
+                    <p class="footer-description">
+                        شركة تنظيف احترافية متخصصة في تقديم حلول تنظيف شاملة بأعلى معايير الجودة والأمان.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li><a href="services.html">خدماتنا</a></li>
+                        <li><a href="about.html">عن الشركة</a></li>
+                        <li><a href="team.html">فريقنا</a></li>
+                        <li><a href="blog.html">المدونة</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>خدماتنا</h4>
+                    <ul>
+                        <li><a href="services.html#home">تنظيف المنازل</a></li>
+                        <li><a href="services.html#sanitization">التعقيم</a></li>
+                        <li><a href="services.html#facade">تنظيف الواجهات</a></li>
+                        <li><a href="services.html#carpet">تنظيف السجاد</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>تواصل معنا</h4>
+                    <ul>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>الرياض، المملكة العربية السعودية</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+966500000000">+966 50 000 0000</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@buraq-cleaning.com">info@buraq-cleaning.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 بريق النظافة. جميع الحقوق محفوظة.</p>
+                <div class="footer-legal">
+                    <a href="privacy.html">سياسة الخصوصية</a>
+                    <a href="terms.html">الشروط والأحكام</a>
+                    <a href="cookies.html">سياسة ملفات تعريف الارتباط</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <a href="https://wa.me/966500000000?text=مرحباً، أرغب في الحصول على استشارة مجانية" class="whatsapp-float" target="_blank" aria-label="تواصل عبر واتساب">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">استشارة مجانية</span>
+    </a>
+    
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span class="toast-message">تم بنجاح!</span>
+        </div>
+    </div>
+    
+    <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <script src="../js/script.js"></script>
+</body>
+</html>
